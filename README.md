@@ -22,7 +22,6 @@ I'm a computer engineer from Ankara, Türkiye. I build trading and fintech softw
 | [go-ledger](https://github.com/niraev/go-ledger) | Double-entry ledger in Go + PostgreSQL: database-enforced balancing, append-only history, deadlock-free locking |
 | [go-checkout-risk](https://github.com/niraev/go-checkout-risk) | Checkout approval engine in Go: parallel checks under one deadline, atomic credit limits, reason codes |
 | [go-reconcile](https://github.com/niraev/go-reconcile) | Go CLI that finds every difference between payment records and a processor's settlement file |
-| [autoqube-showcase](https://github.com/niraev/autoqube-showcase) | Architecture of my closed-beta trading automation platform: FastAPI, Postgres, Redis, React Native, Stripe + RevenueCat |
 | [visionqube-showcase](https://github.com/niraev/visionqube-showcase) | An AI vision pipeline that requires evidence for every value it reads |
 | [TrustMe](https://github.com/niraev/TrustMe) | Graduation project: Android exam attendance with face recognition |
 
