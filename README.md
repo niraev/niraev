@@ -6,7 +6,7 @@ I'm a computer engineer from Ankara, Türkiye. I build trading and fintech softw
   - **AutoQube**: a non-custodial crypto trading automation platform, now in closed beta (FastAPI, PostgreSQL, Redis, React Native)
   - **VisionQube**: an AI app that reads trading screenshots, feeding a liquidation-risk planner (Node.js, PostgreSQL, OpenAI API, MCP)
 - 🌱 I'm learning **Go** by building the pieces of a pay-later company: [installments](https://github.com/niraev/go-installments-api), [a ledger](https://github.com/niraev/go-ledger), [checkout decisions](https://github.com/niraev/go-checkout-risk) and [reconciliation](https://github.com/niraev/go-reconcile).
-- 📈 I've run my own Python trading engine on Binance Futures since 2023, triggered by TradingView alerts.
+- 📈 I've run my own Python trading engine since 2023.
 - 🧪 Those services run on [Kubernetes](https://github.com/niraev/payments-platform), have a [web dashboard](https://niraev.github.io/merchant-dashboard/) and a [support agent](https://github.com/niraev/support-agent).
 - 🤖 I work AI-first with Claude Code.
 - 🎓 I studied Computer Engineering at Atılım University. All courses were taught in English.
